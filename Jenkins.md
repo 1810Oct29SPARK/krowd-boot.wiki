@@ -1,0 +1,1 @@
+Jenkins will take of the build and packaging process for the UI and server side of the project.
