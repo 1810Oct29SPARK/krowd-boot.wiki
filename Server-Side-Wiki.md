@@ -1,0 +1,1 @@
+Server side wiki will go through all the trouble we have and the worker that we completed in order to create an angular project. 
